@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Innovatech Manufacturing Pvt. Ltd. - Services</title>
+  
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family:'Segoe UI',system-ui,sans-serif; line-height:1.7; color:#2d3748; background:#f7fafc; }
+    nav { position:fixed; top:0; width:100%; background:rgba(15,23,42,0.97); backdrop-filter:blur(8px); z-index:1000; box-shadow:0 4px 12px rgba(0,0,0,0.15); }
+    nav .container { max-width:1280px; margin:0 auto; padding:0 1.5rem; display:flex; justify-content:space-between; align-items:center; height:80px; }
+    .logo { color:white; font-size:1.5rem; font-weight:700; letter-spacing:1px; }
+    .nav-links { display:flex; gap:2.2rem; list-style:none; }
+    .nav-links a { color:#e2e8f0; text-decoration:none; font-weight:500; transition:color 0.3s; }
+    .nav-links a:hover, .nav-links a.active { color:#60a5fa; }
+    .container { max-width:1280px; margin:0 auto; padding:0 1.5rem; }
+    .hero { height:60vh; min-height:500px; background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=2000&q=80') center/cover; color:white; display:flex; align-items:center; text-align:center; margin-top:80px; }
+    .hero-content { max-width:900px; margin:0 auto; }
+    .hero h1 { font-size:clamp(2.5rem,6vw,4rem); margin-bottom:1rem; }
+    .section { padding:5rem 1.5rem 4rem; background:white; }
+    .section-title { text-align:center; margin-bottom:2.5rem; color:#1e293b; }
+    .section-title h2 { font-size:2.5rem; margin-bottom:1rem; }
+    .services-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(340px,1fr)); gap:2rem; }
+    .service-card { background:#f8fafc; border-radius:12px; padding:2rem; box-shadow:0 8px 25px rgba(0,0,0,0.06); transition:transform 0.3s ease,box-shadow 0.3s ease; }
+    .service-card:hover { transform:translateY(-10px); box-shadow:0 15px 35px rgba(0,0,0,0.12); }
+    .service-icon { font-size:3rem; margin-bottom:1rem; color:#3b82f6; }
+    .service-card h3 { color:#1e40af; margin-bottom:1rem; font-size:1.5rem; }
+    .service-card p { color:#475569; font-size:1.05rem; }
+    .list { margin-top:1.2rem; padding-left:1.5rem; }
+    .list li { margin-bottom:0.8rem; color:#475569; }
+    footer { background:#0f172a; color:#94a3b8; padding:4rem 1.5rem 2rem; text-align:center; }
+    .footer-links { display:flex; justify-content:center; gap:2.5rem; margin:1.5rem 0 2.5rem; flex-wrap:wrap; }
+    .footer-links a { color:#cbd5e1; text-decoration:none; transition:color 0.3s; }
+    .footer-links a:hover { color:#60a5fa; }
+    @media (max-width:768px) { .nav-links { gap:1.2rem; } .hero { height:50vh; min-height:400px; } }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="container">
+      <div class="logo">Innovatech</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="services.html" class="active">Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Our Services</h1>
+      <p>End-to-end precision manufacturing solutions tailored to your needs</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-title">
+        <h2>Comprehensive Manufacturing Services</h2>
+        <p>From concept to delivery — we handle every stage with precision and reliability</p>
+      </div>
+
+      <div class="services-grid">
+
+        <div class="service-card">
+          <div class="service-icon">🛠️</div>
+          <h3>CNC Machining</h3>
+          <p>3-axis, 4-axis & 5-axis CNC milling and turning. Tight tolerances up to ±0.005 mm. Materials: steel, stainless, aluminum, brass, plastics & more.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">📐</div>
+          <h3>Custom Prototyping & Design</h3>
+          <p>Rapid prototyping with CAD/CAM support. Design for manufacturability (DFM) consultation. Reverse engineering and 3D modeling services available.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">🔩</div>
+          <h3>Assembly & Sub-Assembly</h3>
+          <p>Complete mechanical assemblies, press fits, welding, riveting. Functional testing and quality checks before dispatch.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">✅</div>
+          <h3>Quality Inspection & Certification</h3>
+          <p>CMM inspection, surface roughness testing, hardness testing. Full PPAP documentation. ISO 9001:2015 certified processes.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">🚚</div>
+          <h3>Supply Chain & Logistics</h3>
+          <p>Just-in-time delivery, inventory management, export packaging. Pan-India and international shipping support.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">🔄</div>
+          <h3>Reverse Engineering & Modification</h3>
+          <p>Scan & replicate obsolete parts. Improve existing designs for better performance or cost reduction.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p><strong>Innovatech Manufacturing Pvt. Ltd.</strong></p>
+      <p>Plot No. 45, Sector 10, Artist Village, CBD Belapur, Navi Mumbai, Maharashtra 400706, India</p>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="products.html">Products</a>
+        <a href="contact.html">Contact</a>
+        <a href="tel:+919876543210">+91 98765 43210</a>
+        <a href="mailto:info@innovatechmfg.in">info@innovatechmfg.in</a>
+      </div>
+      <p style="margin-top:2rem; font-size:0.95rem;">© 2026 Innovatech Manufacturing Pvt. Ltd. • GSTIN: 27ABCDE1234F1Z5</p>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Innovatech Manufacturing Pvt. Ltd. - Products</title>
+  
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family:'Segoe UI',system-ui,sans-serif; line-height:1.7; color:#2d3748; background:#f7fafc; }
+    nav { position:fixed; top:0; width:100%; background:rgba(15,23,42,0.97); backdrop-filter:blur(8px); z-index:1000; box-shadow:0 4px 12px rgba(0,0,0,0.15); }
+    nav .container { max-width:1280px; margin:0 auto; padding:0 1.5rem; display:flex; justify-content:space-between; align-items:center; height:80px; }
+    .logo { color:white; font-size:1.5rem; font-weight:700; letter-spacing:1px; }
+    .nav-links { display:flex; gap:2.2rem; list-style:none; }
+    .nav-links a { color:#e2e8f0; text-decoration:none; font-weight:500; transition:color 0.3s; }
+    .nav-links a:hover, .nav-links a.active { color:#60a5fa; }
+    .container { max-width:1280px; margin:0 auto; padding:0 1.5rem; }
+    .hero { height:60vh; min-height:500px; background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=2000&q=80') center/cover; color:white; display:flex; align-items:center; text-align:center; margin-top:80px; }
+    .hero-content { max-width:900px; margin:0 auto; }
+    .hero h1 { font-size:clamp(2.5rem,6vw,4rem); margin-bottom:1rem; }
+    .section { padding:5rem 1.5rem 4rem; background:white; }
+    .section-title { text-align:center; margin-bottom:3rem; color:#1e293b; }
+    .section-title h2 { font-size:2.5rem; margin-bottom:1rem; }
+    .products-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(320px,1fr)); gap:2rem; }
+    .product-card { background:white; border-radius:12px; overflow:hidden; box-shadow:0 10px 30px rgba(0,0,0,0.08); transition:transform 0.3s ease,box-shadow 0.3s ease; text-decoration:none; color:inherit; display:block; }
+    .product-card:hover { transform:translateY(-12px); box-shadow:0 20px 40px rgba(0,0,0,0.15); }
+    .product-card img { width:100%; height:260px; object-fit:cover; }
+    .product-info { padding:1.8rem; text-align:center; }
+    .product-info h3 { color:#1e40af; margin-bottom:0.8rem; font-size:1.4rem; }
+    .product-info p { color:#64748b; margin-bottom:1rem; font-size:1.05rem; }
+    .btn-details { display:inline-block; padding:0.7rem 1.6rem; background:#3b82f6; color:white; border-radius:50px; text-decoration:none; font-weight:500; transition:background 0.3s; }
+    .btn-details:hover { background:#2563eb; }
+    footer { background:#0f172a; color:#94a3b8; padding:4rem 1.5rem 2rem; text-align:center; }
+    .footer-links { display:flex; justify-content:center; gap:2.5rem; margin:1.5rem 0 2.5rem; flex-wrap:wrap; }
+    .footer-links a { color:#cbd5e1; text-decoration:none; transition:color 0.3s; }
+    .footer-links a:hover { color:#60a5fa; }
+    @media (max-width:768px) { .nav-links { gap:1.2rem; } .hero { height:50vh; min-height:400px; } }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="container">
+      <div class="logo">Innovatech</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="products.html" class="active">Products</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Our Products</h1>
+      <p>High-precision CNC machined components and assemblies</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-title">
+        <h2>Featured Precision Parts</h2>
+      </div>
+
+      <div class="products-grid">
+
+        <!-- CNC Shaft 1 -->
+        <a href="product-shaft-1.html" class="product-card">
+          <img src="https://www.tfgusa.com/wp-content/uploads/2021/03/precision-cnc-machining-tfg-usa-2.jpg" alt="Precision CNC Turned Shaft">
+          <div class="product-info">
+            <h3>Precision Turned Shaft</h3>
+            <p>Diameter 10–80 mm • Length up to 1000 mm • Tolerances ±0.005 mm</p>
+            <span class="btn-details">View Details</span>
+          </div>
+        </a>
+
+        <!-- CNC Shaft 2 -->
+        <a href="product-shaft-2.html" class="product-card">
+          <img src="https://www.bakerindustriesinc.com/wp-content/uploads/2023/01/Smaller-CNC.jpg" alt="Hardened Steel CNC Shaft">
+          <div class="product-info">
+            <h3>Hardened Steel Motor Shaft</h3>
+            <p>Hardness HRC 55–62 • Keyway & splines • Automotive & industrial</p>
+            <span class="btn-details">View Details</span>
+          </div>
+        </a>
+
+        <!-- CNC Bracket 1 -->
+        <a href="product-bracket-1.html" class="product-card">
+          <img src="https://images.unsplash.com/photo-1581092160560-1c1e428e9d65?auto=format&fit=crop&w=800&q=90" alt="CNC Machined Mounting Bracket">
+          <div class="product-info">
+            <h3>Custom Mounting Bracket</h3>
+            <p>Aluminum / Mild Steel • Powder coated • Multiple hole patterns</p>
+            <span class="btn-details">View Details</span>
+          </div>
+        </a>
+
+        <!-- CNC Bracket 2 -->
+        <a href="product-bracket-2.html" class="product-card">
+          <img src="https://www.rcoeng.com/hs-fs/hubfs/Closeup-of-modern-CNC-machine.jpg?width=1200&height=800&name=Closeup-of-modern-CNC-machine.jpg" alt="Complex CNC Bracket">
+          <div class="product-info">
+            <h3>Complex Geometry Bracket</h3>
+            <p>5-axis machined • Tight tolerances • Aerospace & robotics</p>
+            <span class="btn-details">View Details</span>
+          </div>
+        </a>
+
+        <!-- Bonus: Flange -->
+        <a href="product-flange.html" class="product-card">
+          <img src="https://images.unsplash.com/photo-1581093450021-4a7360e9a6b5?auto=format&fit=crop&w=800&q=90" alt="CNC Machined Flange">
+          <div class="product-info">
+            <h3>Precision Flange</h3>
+            <p>Stainless Steel / Alloy • Bolt circle accuracy ±0.02 mm</p>
+            <span class="btn-details">View Details</span>
+          </div>
+        </a>
+
+        <!-- Bonus: Housing -->
+        <a href="product-housing.html" class="product-card">
+          <img src="https://lh7-us.googleusercontent.com/1qJmAknAjPW6BThU1NPb57THPVYZfZNwojHulgdr7HqXuYGMgqA8cEui10HPTu7vgL5ugEaDqx94D8yPTWdXVOgxJitb13PNNXKxa3tXyRgqh88lrXUPIST3FCYqAcurzmgI0GNN1KYBYRYvyWoV2nY" alt="CNC Machined Housing">
+          <div class="product-info">
+            <h3>Enclosure / Housing</h3>
+            <p>Custom ports & threads • IP-rated options • Electronics & machinery</p>
+            <span class="btn-details">View Details</span>
+          </div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p><strong>Innovatech Manufacturing Pvt. Ltd.</strong></p>
+      <p>Plot No. 45, Sector 10, Artist Village, CBD Belapur, Navi Mumbai, Maharashtra 400706, India</p>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+        <a href="tel:+919876543210">+91 98765 43210</a>
+        <a href="mailto:info@innovatechmfg.in">info@innovatechmfg.in</a>
+      </div>
+      <p style="margin-top:2rem; font-size:0.95rem;">© 2026 Innovatech Manufacturing Pvt. Ltd. • GSTIN: 27ABCDE1234F1Z5</p>
+    </div>
+  </footer>
+
+</body>
+</html>

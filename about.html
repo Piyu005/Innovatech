@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Innovatech Manufacturing Pvt. Ltd. - About Us</title>
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family:'Segoe UI',system-ui,sans-serif; line-height:1.7; color:#2d3748; background:#f7fafc; }
+    nav { position:fixed; top:0; width:100%; background:rgba(15,23,42,0.97); backdrop-filter:blur(8px); z-index:1000; box-shadow:0 4px 12px rgba(0,0,0,0.15); }
+    nav .container { max-width:1280px; margin:0 auto; padding:0 1.5rem; display:flex; justify-content:space-between; align-items:center; height:80px; }
+    .logo { color:white; font-size:1.5rem; font-weight:700; letter-spacing:1px; }
+    .nav-links { display:flex; gap:2.2rem; list-style:none; }
+    .nav-links a { color:#e2e8f0; text-decoration:none; font-weight:500; transition:color 0.3s; }
+    .nav-links a:hover, .nav-links a.active { color:#60a5fa; }
+    .container { max-width:1280px; margin:0 auto; padding:0 1.5rem; }
+    .hero { height:60vh; min-height:500px; background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=2000&q=80') center/cover; color:white; display:flex; align-items:center; text-align:center; margin-top:80px; }
+    .hero-content { max-width:900px; margin:0 auto; }
+    .hero h1 { font-size:clamp(2.5rem,6vw,4rem); margin-bottom:1rem; }
+    .section { padding:5rem 1.5rem 4rem; background:white; }
+    .section-title { text-align:center; margin-bottom:2.5rem; color:#1e293b; }
+    .section-title h2 { font-size:2.5rem; margin-bottom:1rem; }
+    .about-content { max-width:900px; margin:0 auto; font-size:1.1rem; }
+    .about-content p { margin-bottom:1.5rem; }
+    .highlight { color:#1e40af; font-weight:600; }
+    .gallery { display:grid; grid-template-columns:repeat(auto-fit,minmax(320px,1fr)); gap:1.8rem; margin-top:4rem; }
+    .gallery-item { border-radius:12px; overflow:hidden; box-shadow:0 10px 25px rgba(0,0,0,0.1); transition:transform 0.3s ease; }
+    .gallery-item:hover { transform:translateY(-10px); }
+    .gallery-item img { width:100%; height:240px; object-fit:cover; }
+    footer { background:#0f172a; color:#94a3b8; padding:4rem 1.5rem 2rem; text-align:center; }
+    .footer-links { display:flex; justify-content:center; gap:2.5rem; margin:1.5rem 0 2.5rem; flex-wrap:wrap; }
+    .footer-links a { color:#cbd5e1; text-decoration:none; transition:color 0.3s; }
+    .footer-links a:hover { color:#60a5fa; }
+    @media (max-width:768px) { .nav-links { gap:1.2rem; } .hero { height:50vh; min-height:400px; } .gallery { grid-template-columns:1fr; } }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="container">
+      <div class="logo">Innovatech</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html" class="active">About</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h1>About Innovatech Manufacturing</h1>
+      <p>Engineering Excellence Since 2015</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-title"><h2>Who We Are</h2></div>
+      <div class="about-content">
+        <p>Innovatech Manufacturing Pvt. Ltd. is a <span class="highlight">leading precision engineering company</span> based in Navi Mumbai, Maharashtra, India. Established in 2015, we specialize in manufacturing high-quality CNC machined components, assemblies, and custom fabrications for industries including automotive, aerospace, electronics, medical devices, and heavy engineering.</p>
+        <p>Our <span class="highlight">25,000 sq ft modern facility</span> is equipped with state-of-the-art CNC machines, advanced inspection equipment, and a dedicated team of engineers and skilled technicians. We are proud to be <span class="highlight">ISO 9001:2015 certified</span>, ensuring consistent quality and continuous improvement in every process.</p>
+        <p>With a strong focus on innovation, precision, and customer satisfaction, we deliver <span class="highlight">zero-defect</span> solutions with tight tolerances (up to ±0.005 mm), full traceability, and on-time delivery. Our clients trust us for everything from rapid prototyping to high-volume production.</p>
+        <p>At Innovatech, we believe in building long-term partnerships through technical expertise, transparent communication, and sustainable manufacturing practices.</p>
+      </div>
+
+      <div class="gallery">
+        <div class="gallery-item"><img src="https://sinoextrud.com/wp-content/uploads/modern-manufacturing-facility.webp" alt="Modern manufacturing facility"></div>
+        <div class="gallery-item"><img src="https://c8.alamy.com/comp/RM7ACR/cnc-machine-in-modern-industrial-mechanical-engineering-workers-at-the-workplace-RM7ACR.jpg" alt="CNC operators at work"></div>
+        <div class="gallery-item"><img src="https://as2.ftcdn.net/jpg/02/92/34/13/1000_F_292341336_XNtDlTzF3t6WFJVvPJA3axBtXwlIzuZN.jpg" alt="Engineering team discussion"></div>
+        <div class="gallery-item"><img src="https://www.rcoeng.com/hs-fs/hubfs/Closeup-of-modern-CNC-machine.jpg?width=1200&height=800&name=Closeup-of-modern-CNC-machine.jpg" alt="Precision CNC machining"></div>
+        <div class="gallery-item"><img src="https://res.cloudinary.com/certifier/image/upload/v1761036251/Frame_18953_11zon_7d73daf8c2.webp" alt="ISO 9001 certification"></div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p><strong>Innovatech Manufacturing Pvt. Ltd.</strong></p>
+      <p>Plot No. 45, Sector 10, Artist Village, CBD Belapur, Navi Mumbai, Maharashtra 400706, India</p>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+        <a href="tel:+919876543210">+91 98765 43210</a>
+        <a href="mailto:info@innovatechmfg.in">info@innovatechmfg.in</a>
+      </div>
+      <p style="margin-top:2rem; font-size:0.95rem;">© 2026 Innovatech Manufacturing Pvt. Ltd. • GSTIN: 27ABCDE1234F1Z5</p>
+    </div>
+  </footer>
+
+</body>
+</html>
